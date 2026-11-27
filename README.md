@@ -3,6 +3,14 @@
 Run commands from this folder. Scripts that run LEVEL need `level8.0.exe` here.
 Replace the example input names and quantum numbers with yours.
 
+## Requirements
+
+- Python with Tkinter, plus `matplotlib`: install Python packages with
+  `python -m pip install -r requirements.txt`.
+- `level8.0.exe` is needed for scripts that run LEVEL and is included here.
+- MiKTeX with `pdflatex` is only needed to compile the LaTeX progress note in
+  `docs/`. No Python LaTeX package is used.
+
 ## 1. Calculate energy levels or FCF
 
 ```powershell
